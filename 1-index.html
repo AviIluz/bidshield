@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BidShield — Pre-Bid RFP Compliance &amp; Risk Intelligence for MEP Contractors</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.-top-3{top:-0.75rem}.right-6{right:1.5rem}.top-0{top:0px}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-10{margin-top:2.5rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-2{height:0.5rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-9{height:2.25rem}.w-10{width:2.5rem}.w-2{width:0.5rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-9{width:2.25rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-6xl{max-width:72rem}.max-w-lg{max-width:32rem}.shrink-0{flex-shrink:0}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-12{gap:3rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-7{gap:1.75rem}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.scroll-smooth{scroll-behavior:smooth}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-y{border-top-width:1px;border-bottom-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-400\/30{border-color:rgb(251 191 36 / 0.3)}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-700\/80{border-color:rgb(51 65 85 / 0.8)}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-slate-900{--tw-border-opacity:1;border-color:rgb(15 23 42 / var(--tw-border-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-400\/10{background-color:rgb(251 191 36 / 0.1)}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/20{background-color:rgb(16 185 129 / 0.2)}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.bg-rose-500\/20{background-color:rgb(244 63 94 / 0.2)}.bg-sky-500\/20{background-color:rgb(14 165 233 / 0.2)}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-800\/60{background-color:rgb(30 41 59 / 0.6)}.bg-slate-800\/90{background-color:rgb(30 41 59 / 0.9)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/70{background-color:rgb(15 23 42 / 0.7)}.bg-slate-950\/70{background-color:rgb(2 6 23 / 0.7)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.p-1\.5{padding:0.375rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.p-5{padding:1.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-4{padding-bottom:1rem}.pt-6{padding-top:1.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.selection\:bg-amber-200 *::selection{--tw-bg-opacity:1;background-color:rgb(253 230 138 / var(--tw-bg-opacity, 1))}.selection\:text-slate-900 *::selection{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.selection\:bg-amber-200::selection{--tw-bg-opacity:1;background-color:rgb(253 230 138 / var(--tw-bg-opacity, 1))}.selection\:text-slate-900::selection{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.hover\:bg-amber-400:hover{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-800:hover{--tw-bg-opacity:1;background-color:rgb(6 95 70 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:text-slate-700:hover{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.focus\:border-slate-900:focus{--tw-border-opacity:1;border-color:rgb(15 23 42 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width: 640px){.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-24{padding-top:6rem;padding-bottom:6rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:leading-\[1\.12\]{line-height:1.12}}@media (min-width: 768px){.md\:flex{display:flex}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-end{align-items:flex-end}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}}</style></head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-amber-200 selection:text-slate-900">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5">
+        <div class="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-900 text-amber-400">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"></path>
+          </svg>
+        </div>
+        <span class="text-lg font-extrabold tracking-tight text-slate-900">BidShield</span>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm font-medium text-slate-600 md:flex">
+        <a href="#problem" class="hover:text-slate-900 transition">Why Bids Fail</a>
+        <a href="#sample" class="hover:text-slate-900 transition">Live Sample Report</a>
+        <a href="#pricing" class="hover:text-slate-900 transition">Pricing</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button id="navCtaBtn" type="button" class="rounded-lg bg-slate-900 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-slate-800 transition">
+          Get Free RFP Audit
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative overflow-hidden bg-slate-900 text-white">
+    <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
+      <div class="grid items-center gap-12 lg:grid-cols-12">
+        <div class="lg:col-span-7">
+          <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3.5 py-1 text-xs font-semibold text-amber-300">
+            <span class="h-2 w-2 rounded-full bg-amber-400"></span>
+            Built for Commercial HVAC, Electrical &amp; MEP Contractors
+          </div>
+          <h1 class="text-3xl font-extrabold tracking-tight text-white sm:text-5xl sm:leading-[1.12]">
+            Stop Spending 15 Hours Reading 250-Page Public RFPs.
+          </h1>
+          <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+            Send us any public or municipal solicitation PDF. Within 24 hours, get a page-referenced <strong class="text-white">Go/No-Go Brief</strong>, every <strong class="text-white">Pass/Fail Requirement</strong>, and hidden <strong class="text-white">Liquidated Damages &amp; Scope Traps</strong>—before your estimating team invests a single hour.
+          </p>
+
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+            <button id="heroPrimaryBtn" type="button" class="inline-flex items-center justify-center gap-2 rounded-lg bg-amber-500 px-6 py-3.5 text-sm font-bold text-slate-950 shadow-lg hover:bg-amber-400 transition">
+              Request Free 24h RFP Breakdown
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path>
+              </svg>
+            </button>
+            <a href="#sample" class="inline-flex items-center justify-center rounded-lg border border-slate-700 bg-slate-800/60 px-6 py-3.5 text-sm font-semibold text-slate-200 hover:bg-slate-800 transition">
+              Inspect Sample Output
+            </a>
+          </div>
+
+          <div class="mt-8 grid grid-cols-3 gap-4 border-t border-slate-800 pt-6 text-left">
+            <div>
+              <div class="text-xl font-extrabold text-amber-400 sm:text-2xl">24 hrs</div>
+              <div class="text-xs text-slate-400">Turnaround per RFP</div>
+            </div>
+            <div>
+              <div class="text-xl font-extrabold text-white sm:text-2xl">100%</div>
+              <div class="text-xs text-slate-400">Page-cited clauses</div>
+            </div>
+            <div>
+              <div class="text-xl font-extrabold text-white sm:text-2xl">$0</div>
+              <div class="text-xs text-slate-400">First audit risk-free</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Quick Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl border border-slate-700/80 bg-slate-800/90 p-6 shadow-2xl">
+            <div class="flex items-center justify-between border-b border-slate-700 pb-4">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-amber-400">Sample Pre-Bid Alert</p>
+                <p class="mt-0.5 text-sm font-bold text-white">Municipal HVAC &amp; Chiller Replacement</p>
+              </div>
+              <span class="rounded-md bg-rose-500/20 px-2.5 py-1 text-xs font-bold text-rose-300">3 High Risks</span>
+            </div>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="flex items-start gap-3 rounded-lg bg-slate-900/70 p-3">
+                <span class="mt-0.5 rounded bg-amber-500/20 shrink-0 whitespace-nowrap px-2 py-0.5 text-xs font-bold text-amber-300">p. 47</span>
+                <div>
+                  <p class="font-semibold text-white">Liquidated Damages: $1,500/day</p>
+                  <p class="text-xs text-slate-400">Applies immediately after 90-day substantial completion window.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3 rounded-lg bg-slate-900/70 p-3">
+                <span class="mt-0.5 rounded bg-emerald-500/20 shrink-0 whitespace-nowrap px-2 py-0.5 text-xs font-bold text-emerald-300">p. 18</span>
+                <div>
+                  <p class="font-semibold text-white">Mandatory Site Walk: Dec 18, 9:00 AM</p>
+                  <p class="text-xs text-slate-400">Non-attendance is an automatic bid disqualification.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3 rounded-lg bg-slate-900/70 p-3">
+                <span class="mt-0.5 rounded bg-sky-500/20 shrink-0 whitespace-nowrap px-2 py-0.5 text-xs font-bold text-sky-300">p. 112</span>
+                <div>
+                  <p class="font-semibold text-white">10% Bid Bond + 100% Performance Bond</p>
+                  <p class="text-xs text-slate-400">Requires surety A- rating or higher submitted with envelope A.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem Section -->
+  <section id="problem" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+    <div class="max-w-2xl">
+      <h2 class="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+        Why Great Contractors Lose Money Before They Even Submit
+      </h2>
+      <p class="mt-3 text-slate-600">
+        Generic AI tools fail on 200-page technical specs. Missing one line in an addendum can disqualify your bid or trap your margin.
+      </p>
+    </div>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-3">
+      <div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+        <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-amber-100 text-amber-700 font-bold">01</div>
+        <h3 class="text-base font-bold text-slate-900">Estimator Bottleneck</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-600">
+          Senior estimators burn nights and weekends hunting for bonding limits, licensing rules, and site-walk dates instead of pricing equipment and labor.
+        </p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+        <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-amber-100 text-amber-700 font-bold">02</div>
+        <h3 class="text-base font-bold text-slate-900">Hidden Contractual Traps</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-600">
+          One-sided indemnification, strict Buy America clauses, or $2,000/day liquidated damages buried on page 142 can wipe out project profit.
+        </p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+        <div class="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-amber-100 text-amber-700 font-bold">03</div>
+        <h3 class="text-base font-bold text-slate-900">Technical Disqualifications</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-600">
+          A missing notarized form, wrong NAICS experience, or missed addendum signature means weeks of estimating work thrown in the trash.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Sample Report Previewer -->
+  <section id="sample" class="border-y border-slate-200 bg-white py-16">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6">
+      <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Interactive Deliverable Preview</span>
+          <h2 class="mt-1 text-2xl font-extrabold text-slate-900 sm:text-3xl">What You Receive Within 24 Hours</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" role="tablist">
+          <button type="button" data-tab="gonogo" class="sample-tab rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white transition">
+            1. Go / No-Go Brief
+          </button>
+          <button type="button" data-tab="passfail" class="sample-tab rounded-lg bg-slate-100 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-200 transition">
+            2. Pass / Fail Matrix
+          </button>
+          <button type="button" data-tab="risks" class="sample-tab rounded-lg bg-slate-100 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-200 transition">
+            3. Contract &amp; Scope Risks
+          </button>
+        </div>
+      </div>
+
+      <div id="sampleContent" class="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
+        <div class="grid gap-6 md:grid-cols-3">
+          <div class="rounded-xl bg-white p-5 border border-slate-200">
+            <p class="text-xs font-semibold uppercase text-slate-500">Recommended Decision</p>
+            <p class="mt-2 text-2xl font-extrabold text-amber-600">CONDITIONAL GO</p>
+            <p class="mt-2 text-xs text-slate-600">Strong scope fit for commercial HVAC, but requires confirming surety capacity &amp; mandatory walk attendance.</p>
+          </div>
+          <div class="rounded-xl bg-white p-5 border border-slate-200">
+            <p class="text-xs font-semibold uppercase text-slate-500">Key Deadlines</p>
+            <ul class="mt-2 space-y-1.5 text-xs text-slate-700">
+              <li><strong>Site Walk (Mandatory):</strong> Dec 18, 09:00 AM (p. 18)</li>
+              <li><strong>RFI Questions Due:</strong> Dec 23, 02:00 PM (p. 21)</li>
+              <li><strong>Final Bid Submission:</strong> Jan 08, 02:00 PM (p. 4)</li>
+            </ul>
+          </div>
+          <div class="rounded-xl bg-white p-5 border border-slate-200">
+            <p class="text-xs font-semibold uppercase text-slate-500">Estimated Margin Impact</p>
+            <p class="mt-2 text-2xl font-extrabold text-slate-900">3 Risk Flags</p>
+            <p class="mt-2 text-xs text-slate-600">Night-shift labor premium &amp; 18-week chiller lead time conflict with 90-day completion clause.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+    <div class="mx-auto max-w-2xl text-center">
+      <h2 class="text-2xl font-extrabold text-slate-900 sm:text-3xl">Simple, Zero-Risk Pricing</h2>
+      <p class="mt-3 text-slate-600">
+        Try it on a live solicitation for free first. Only pay when it saves your team hours and protects your margin.
+      </p>
+    </div>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-3">
+      <div class="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
+        <p class="text-sm font-bold text-amber-600">First-Time Trial</p>
+        <div class="mt-2 flex items-baseline gap-1">
+          <span class="text-4xl font-extrabold text-slate-900">$0</span>
+          <span class="text-sm text-slate-500">/ first RFP</span>
+        </div>
+        <p class="mt-3 text-sm text-slate-600">Test us on one open public solicitation up to 300 pages.</p>
+        <ul class="mt-6 space-y-2.5 text-sm text-slate-700">
+          <li>✓ 1-Page Go/No-Go Executive Brief</li>
+          <li>✓ Pass/Fail Requirements Matrix</li>
+          <li>✓ Top 5 Contractual &amp; Scope Risks</li>
+          <li>✓ Exact PDF Page Citations</li>
+        </ul>
+        <button type="button" class="open-audit-modal mt-8 w-full rounded-lg border border-slate-300 bg-white py-2.5 text-sm font-semibold text-slate-900 hover:bg-slate-50 transition">
+          Claim Free Audit
+        </button>
+      </div>
+
+      <div class="relative rounded-2xl border-2 border-slate-900 bg-slate-900 p-7 text-white shadow-xl">
+        <span class="absolute -top-3 right-6 rounded-full bg-amber-500 px-3 py-0.5 text-xs font-bold text-slate-950">Most Popular</span>
+        <p class="text-sm font-bold text-amber-400">Monthly Bid Concierge</p>
+        <div class="mt-2 flex items-baseline gap-1">
+          <span class="text-4xl font-extrabold text-white">$2,500</span>
+          <span class="text-sm text-slate-400">/ month</span>
+        </div>
+        <p class="mt-3 text-sm text-slate-300">For active contractors bidding 4–10+ public/commercial RFPs monthly.</p>
+        <ul class="mt-6 space-y-2.5 text-sm text-slate-200">
+          <li>✓ Up to 8 Full RFP Audits / month</li>
+          <li>✓ 24-Hour Turnaround Guarantee</li>
+          <li>✓ Addendum &amp; Deviation Tracking</li>
+          <li>✓ Drafted Technical &amp; Past-Performance Narrative</li>
+        </ul>
+        <button type="button" class="open-audit-modal mt-8 w-full rounded-lg bg-amber-500 py-2.5 text-sm font-bold text-slate-950 hover:bg-amber-400 transition">
+          Start With Free Pilot
+        </button>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
+        <p class="text-sm font-bold text-slate-500">Per-Bid Pack</p>
+        <div class="mt-2 flex items-baseline gap-1">
+          <span class="text-4xl font-extrabold text-slate-900">$750</span>
+          <span class="text-sm text-slate-500">/ single RFP</span>
+        </div>
+        <p class="mt-3 text-sm text-slate-600">Pay-as-you-go for occasional large municipal or federal bids.</p>
+        <ul class="mt-6 space-y-2.5 text-sm text-slate-700">
+          <li>✓ Full Compliance &amp; Risk Matrix</li>
+          <li>✓ Submission Checklist &amp; Forms Map</li>
+          <li>✓ Clarifying RFI Questions Drafted</li>
+          <li>✓ Zero Monthly Commitment</li>
+        </ul>
+        <button type="button" class="open-audit-modal mt-8 w-full rounded-lg border border-slate-300 bg-white py-2.5 text-sm font-semibold text-slate-900 hover:bg-slate-50 transition">
+          Book Single Audit
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white py-8 text-center text-xs text-slate-500">
+    <div class="mx-auto max-w-6xl px-4">
+      BidShield — Pre-Bid Compliance &amp; Risk Intelligence for MEP, HVAC &amp; Electrical Contractors. Zero-Data-Retention Policy.
+    </div>
+  </footer>
+
+  <!-- Request Modal -->
+  <div id="auditModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-lg rounded-2xl bg-white p-6 shadow-2xl sm:p-8">
+      <div class="flex items-start justify-between">
+        <div>
+          <h3 class="text-xl font-extrabold text-slate-900">Request Your Free 24h RFP Audit</h3>
+          <p class="mt-1 text-sm text-slate-600">Paste a link to an open solicitation (e.g. SAM.gov or city portal) and we will return your Go/No-Go brief within 24 hours.</p>
+        </div>
+        <button id="closeModalBtn" type="button" class="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <form id="auditForm" class="mt-6 space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-slate-700">Company Name</label>
+          <input id="companyInput" type="text" required="" placeholder="e.g. Apex Mechanical &amp; HVAC" class="mt-1 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:border-slate-900 focus:outline-none">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700">Work Email</label>
+          <input id="emailInput" type="email" required="" placeholder="estimator@company.com" class="mt-1 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:border-slate-900 focus:outline-none">
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700">Solicitation URL or Notice ID</label>
+          <input id="rfpInput" type="text" required="" placeholder="https://sam.gov/... or RFP #2026-104" class="mt-1 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm focus:border-slate-900 focus:outline-none">
+        </div>
+        <button type="submit" class="w-full rounded-lg bg-slate-900 py-3 text-sm font-bold text-white hover:bg-slate-800 transition">
+          Generate Free Audit Request
+        </button>
+      </form>
+
+      <div id="formConfirmation" class="mt-5 hidden rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-900">
+        <p class="font-bold">Request Ready</p>
+        <p id="confirmDetails" class="mt-1 text-xs text-emerald-800"></p>
+        <button id="copyRequestBtn" type="button" class="mt-3 rounded-lg bg-emerald-700 px-3 py-1.5 text-xs font-semibold text-white hover:bg-emerald-800">
+          Copy Summary to Clipboard
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const sampleData = {
+      gonogo: `
+        <div class="grid gap-6 md:grid-cols-3">
+          <div class="rounded-xl bg-white p-5 border border-slate-200">
+            <p class="text-xs font-semibold uppercase text-slate-500">Recommended Decision</p>
+            <p class="mt-2 text-2xl font-extrabold text-amber-600">CONDITIONAL GO</p>
+            <p class="mt-2 text-xs text-slate-600">Strong scope fit for commercial HVAC, but requires confirming surety capacity &amp; mandatory walk attendance.</p>
+          </div>
+          <div class="rounded-xl bg-white p-5 border border-slate-200">
+            <p class="text-xs font-semibold uppercase text-slate-500">Key Deadlines</p>
+            <ul class="mt-2 space-y-1.5 text-xs text-slate-700">
+              <li><strong>Site Walk (Mandatory):</strong> Dec 18, 09:00 AM (p. 18)</li>
+              <li><strong>RFI Questions Due:</strong> Dec 23, 02:00 PM (p. 21)</li>
+              <li><strong>Final Bid Submission:</strong> Jan 08, 02:00 PM (p. 4)</li>
+            </ul>
+          </div>
+          <div class="rounded-xl bg-white p-5 border border-slate-200">
+            <p class="text-xs font-semibold uppercase text-slate-500">Estimated Margin Impact</p>
+            <p class="mt-2 text-2xl font-extrabold text-slate-900">3 Risk Flags</p>
+            <p class="mt-2 text-xs text-slate-600">Night-shift labor premium &amp; 18-week chiller lead time conflict with 90-day completion clause.</p>
+          </div>
+        </div>
+      `,
+      passfail: `
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-sm">
+            <thead>
+              <tr class="border-b border-slate-200 text-xs uppercase text-slate-500">
+                <th class="py-3 pr-4">Requirement</th>
+                <th class="py-3 pr-4">Threshold</th>
+                <th class="py-3 pr-4">Page</th>
+                <th class="py-3">Status</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 text-xs sm:text-sm">
+              <tr>
+                <td class="py-3 pr-4 font-semibold text-slate-900">Active State Mechanical / HVAC License</td>
+                <td class="py-3 pr-4 text-slate-600">Class A / Unlimited</td>
+                <td class="py-3 pr-4 font-mono text-slate-500">p. 14</td>
+                <td class="py-3"><span class="rounded bg-emerald-100 px-2 py-0.5 text-xs font-bold text-emerald-800">Pass / Verify</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-semibold text-slate-900">Similar Public Chiller Projects (Last 5 Yrs)</td>
+                <td class="py-3 pr-4 text-slate-600">Min. 3 projects &ge; $400K each</td>
+                <td class="py-3 pr-4 font-mono text-slate-500">p. 22</td>
+                <td class="py-3"><span class="rounded bg-amber-100 px-2 py-0.5 text-xs font-bold text-amber-800">Action Needed</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-semibold text-slate-900">EMR (Experience Modification Rate)</td>
+                <td class="py-3 pr-4 text-slate-600">&le; 1.00 for past 3 years</td>
+                <td class="py-3 pr-4 font-mono text-slate-500">p. 29</td>
+                <td class="py-3"><span class="rounded bg-emerald-100 px-2 py-0.5 text-xs font-bold text-emerald-800">Pass / Verify</span></td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-semibold text-slate-900">Bid &amp; Performance Bonding</td>
+                <td class="py-3 pr-4 text-slate-600">10% Bid / 100% Perf &amp; Payment</td>
+                <td class="py-3 pr-4 font-mono text-slate-500">p. 112</td>
+                <td class="py-3"><span class="rounded bg-amber-100 px-2 py-0.5 text-xs font-bold text-amber-800">Confirm Surety</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      `,
+      risks: `
+        <div class="space-y-4">
+          <div class="rounded-xl border border-rose-200 bg-rose-50/70 p-4">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-bold text-rose-900">HIGH RISK: Liquidated Damages vs. Equipment Lead Time</span>
+              <span class="rounded bg-rose-200 px-2 py-0.5 font-mono text-xs font-bold text-rose-900">p. 47 &amp; p. 88</span>
+            </div>
+            <p class="mt-1.5 text-xs text-rose-800">Contract mandates 90-day completion with $1,500/day penalty, but specified 150-ton chillers currently carry 16–20 week OEM lead times. Recommend submitting RFI to tie NTP to equipment delivery.</p>
+          </div>
+          <div class="rounded-xl border border-amber-200 bg-amber-50/70 p-4">
+            <div class="flex items-center justify-between">
+              <span class="text-sm font-bold text-amber-900">MEDIUM RISK: Unpriced After-Hours Cutover</span>
+              <span class="rounded bg-amber-200 px-2 py-0.5 font-mono text-xs font-bold text-amber-900">p. 64</span>
+            </div>
+            <p class="mt-1.5 text-xs text-amber-800">All main electrical tie-ins and crane picks must occur Saturdays 10 PM–6 AM without separate line item. Must price overtime multiplier into Division 23 base bid.</p>
+          </div>
+        </div>
+      `
+    };
+
+    const sampleContent = document.getElementById('sampleContent');
+    const tabs = document.querySelectorAll('.sample-tab');
+
+    function renderTab(key) {
+      sampleContent.innerHTML = sampleData[key];
+      tabs.forEach(btn => {
+        const active = btn.getAttribute('data-tab') === key;
+        btn.className = active
+          ? 'sample-tab rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white transition'
+          : 'sample-tab rounded-lg bg-slate-100 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-200 transition';
+      });
+    }
+
+    tabs.forEach(btn => {
+      btn.addEventListener('click', () => renderTab(btn.getAttribute('data-tab')));
+    });
+    renderTab('gonogo');
+
+    // Modal handling
+    const modal = document.getElementById('auditModal');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const openBtns = [
+      document.getElementById('navCtaBtn'),
+      document.getElementById('heroPrimaryBtn'),
+      ...document.querySelectorAll('.open-audit-modal')
+    ];
+
+    function openModal() {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    openBtns.forEach(b => b && b.addEventListener('click', openModal));
+    closeModalBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    const form = document.getElementById('auditForm');
+    const confirmBox = document.getElementById('formConfirmation');
+    const confirmDetails = document.getElementById('confirmDetails');
+    const copyBtn = document.getElementById('copyRequestBtn');
+    let lastSummary = '';
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const company = document.getElementById('companyInput').value.trim();
+      const email = document.getElementById('emailInput').value.trim();
+      const rfp = document.getElementById('rfpInput').value.trim();
+      lastSummary = `RFP Audit Request | Company: ${company} | Email: ${email} | Solicitation: ${rfp}`;
+      confirmDetails.textContent = lastSummary;
+      confirmBox.classList.remove('hidden');
+    });
+
+    copyBtn.addEventListener('click', () => {
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(lastSummary);
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = lastSummary;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => { copyBtn.textContent = 'Copy Summary to Clipboard'; }, 2000);
+      } catch (err) {
+        copyBtn.textContent = 'Copy manually above';
+      }
+    });
+  </script>
+
+</body></html>

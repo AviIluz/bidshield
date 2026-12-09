@@ -495,13 +495,14 @@
       btn.disabled = true; btn.textContent = 'Sending...';
       let sent = false;
       try {
-        const res = await fetch('https://formsubmit.co/ajax/aviiluz1000@gmail.com', {
+        const ctrl = new AbortController();
+        const to = setTimeout(() => ctrl.abort(), 15000);
+        const res = await fetch('https://formspree.io/f/mdezaegz', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          signal: ctrl.signal,
           body: JSON.stringify({
             _subject: 'BidShield RFP Audit Request - ' + company,
-            _template: 'table',
-            _honey: '',
             company: company,
             email: email,
             solicitation: rfp,
@@ -509,6 +510,7 @@
             page: location.href
           })
         });
+        clearTimeout(to);
         sent = res.ok;
       } catch (err) { sent = false; }
       confirmDetails.textContent = sent
